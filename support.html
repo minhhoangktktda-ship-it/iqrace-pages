@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — IQ Race</title>
+<style>
+  :root {
+    --stroop-red: #E8433D;
+    --stroop-blue: #3B6FE0;
+    --stroop-green: #2FA84F;
+    --stroop-yellow: #F2B705;
+    --ink: #1C1D21;
+    --ink-soft: #52555F;
+    --paper: #FDFDFC;
+    --line: #E6E5E1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .stripe { height: 6px; display: flex; }
+  .stripe span { flex: 1; }
+  .stripe span:nth-child(1) { background: var(--stroop-red); }
+  .stripe span:nth-child(2) { background: var(--stroop-blue); }
+  .stripe span:nth-child(3) { background: var(--stroop-green); }
+  .stripe span:nth-child(4) { background: var(--stroop-yellow); }
+
+  header {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 24px 8px;
+  }
+  header .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    font-weight: 600;
+    margin: 0 0 6px;
+  }
+  header h1 {
+    font-size: 32px;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  header p.sub { color: var(--ink-soft); font-size: 16px; }
+
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 8px 24px 80px;
+  }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+  }
+  .card h2 {
+    font-size: 17px;
+    margin: 0 0 8px;
+  }
+  .card p { margin: 0; color: var(--ink-soft); font-size: 15px; }
+  .card a.button {
+    display: inline-block;
+    margin-top: 14px;
+    background: var(--stroop-blue);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 8px;
+  }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+  }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  details p {
+    color: var(--ink-soft);
+    margin: 10px 0 0;
+    font-size: 15px;
+  }
+  a { color: var(--stroop-blue); }
+  footer {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 24px 24px 48px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="stripe"><span></span><span></span><span></span><span></span></div>
+
+<header>
+  <p class="eyebrow">IQ Race</p>
+  <h1>Support</h1>
+  <p class="sub">Stuck on a level, found a bug, or just have feedback? We're happy to help.</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Contact us directly</h2>
+    <p>Email us and we'll get back to you as soon as we can.</p>
+    <a class="button" href="mailto:iqracegame@gmail.com">iqracegame@gmail.com</a>
+  </div>
+
+  <section style="margin-top: 40px;">
+    <details open>
+      <summary>How do I play IQ Race?</summary>
+      <p>Tap the COLOR the word is shown in — not the word itself. The faster and more accurately you answer, the higher you climb the leaderboard.</p>
+    </details>
+    <details>
+      <summary>My score isn't showing up on the leaderboard</summary>
+      <p>Make sure you have an internet connection while playing, since leaderboards sync live. If it still doesn't appear after a few minutes, email us with your in-game nickname and we'll look into it.</p>
+    </details>
+    <details>
+      <summary>How do I challenge a friend?</summary>
+      <p>Open your friends list from the main menu and tap the challenge icon next to their name. They'll get a notification to accept.</p>
+    </details>
+    <details>
+      <summary>I want my data deleted</summary>
+      <p>Email us at the address above with your in-game nickname and we'll remove your player data. See our <a href="privacy-policy.html">Privacy Policy</a> for more detail.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  IQ Race — a game by DREAM MOTION
+</footer>
+
+</body>
+</html>
