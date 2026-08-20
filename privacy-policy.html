@@ -23,71 +23,36 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     line-height: 1.65;
   }
-  .stripe {
-    height: 6px;
-    display: flex;
-  }
+  .stripe { height: 6px; display: flex; }
   .stripe span { flex: 1; }
   .stripe span:nth-child(1) { background: var(--stroop-red); }
   .stripe span:nth-child(2) { background: var(--stroop-blue); }
   .stripe span:nth-child(3) { background: var(--stroop-green); }
   .stripe span:nth-child(4) { background: var(--stroop-yellow); }
 
-  header {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 48px 24px 8px;
-  }
-  header .eyebrow {
-    font-size: 13px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-soft);
-    font-weight: 600;
-    margin: 0 0 6px;
-  }
-  header h1 {
-    font-size: 32px;
-    margin: 0 0 4px;
-    letter-spacing: -0.01em;
-  }
-  header .updated {
-    color: var(--ink-soft);
-    font-size: 14px;
-    margin: 0;
-  }
-
-  main {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 8px 24px 80px;
-  }
-  section { margin-top: 36px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 32px; letter-spacing: -0.6px; margin: 0 0 6px; }
+  .dateline { color: var(--ink-soft); font-size: 14px; margin: 0 0 36px; }
   h2 {
-    font-size: 19px;
-    border-left: 3px solid var(--stroop-blue);
-    padding-left: 10px;
-    margin: 0 0 12px;
-  }
-  p, li { color: var(--ink); font-size: 16px; }
-  ul { padding-left: 20px; margin: 8px 0; }
-  li { margin-bottom: 6px; }
-  a { color: var(--stroop-blue); }
-  .note {
-    background: #F4F6FB;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 14px 16px;
-    font-size: 14px;
-    color: var(--ink-soft);
-  }
-  footer {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 24px 24px 48px;
+    font-size: 19px; letter-spacing: -0.2px;
+    margin: 40px 0 12px; padding-top: 20px;
     border-top: 1px solid var(--line);
-    color: var(--ink-soft);
-    font-size: 14px;
+  }
+  h3 { font-size: 15px; margin: 22px 0 6px; }
+  p, li { color: var(--ink-soft); font-size: 15.5px; }
+  li { margin-bottom: 7px; }
+  ul { padding-left: 22px; }
+  strong { color: var(--ink); }
+  a { color: var(--stroop-blue); }
+  .lede {
+    background: #F6F7FB; border-left: 3px solid var(--stroop-blue);
+    padding: 16px 18px; border-radius: 0 8px 8px 0; margin-bottom: 8px;
+  }
+  .lede p { margin: 0; color: var(--ink); }
+  footer {
+    margin-top: 56px; padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft); font-size: 13.5px;
   }
 </style>
 </head>
@@ -95,72 +60,117 @@
 
 <div class="stripe"><span></span><span></span><span></span><span></span></div>
 
-<header>
-  <p class="eyebrow">IQ Race</p>
+<div class="wrap">
+
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: July 2026</p>
-</header>
+  <p class="dateline">IQ Race — Train Your Brain · Last updated: 20 August 2026</p>
 
-<main>
-  <section>
-    <p>This Privacy Policy explains what information IQ Race ("the app", "we", "us") collects, how it is used, and the choices you have. IQ Race is a brain-training reaction game where players match colors against the clock and compete on leaderboards.</p>
-  </section>
+  <div class="lede">
+    <p>IQ Race has no sign-up, no login and no password. You can play the whole
+    game without giving us your name, your email or anything else that
+    identifies you. This page explains the small amount of data that does leave
+    your device, and why.</p>
+  </div>
 
-  <section>
-    <h2>Information we collect</h2>
-    <ul>
-      <li><strong>Player profile:</strong> the nickname and avatar you choose inside the app.</li>
-      <li><strong>Gameplay data:</strong> scores, reaction times, and progress, used to power leaderboards and challenges.</li>
-      <li><strong>Device / anonymous identifier:</strong> a randomly generated ID used to recognize your account between sessions, even if you don't create a traditional login.</li>
-      <li><strong>Facebook information (optional):</strong> if you choose to share your score or invite friends via Facebook, we receive the basic profile information and friend list permissions you approve at that time. IQ Race never posts on your behalf without your action.</li>
-      <li><strong>Basic usage analytics:</strong> aggregated, anonymized information about how the app is used (such as crash reports and feature usage), used to fix bugs and improve the game.</li>
-    </ul>
-  </section>
+  <h2>1. Data that never leaves your device</h2>
+  <p>Most of what the game knows about you is stored only in your phone's local
+  storage and is never uploaded anywhere:</p>
+  <ul>
+    <li>Your profile photo, if you set one</li>
+    <li>Your scores, best results and daily streak</li>
+    <li>Your Brain Profile measures (Speed, Focus, Memory, Math, Spatial)</li>
+    <li>Neurons, unlocked cosmetics and VEX customisation</li>
+    <li>App settings such as language and sound</li>
+  </ul>
+  <p>Deleting the app removes all of it.</p>
 
-  <section>
-    <h2>How we use this information</h2>
-    <ul>
-      <li>To operate weekly leaderboards, friend challenges, and battle rooms.</li>
-      <li>To show your chosen avatar and title (such as the current #1 crown) to other players.</li>
-      <li>To keep the app configured correctly and roll out fixes and new content remotely.</li>
-      <li>To understand, in aggregate, which features are used and where the app can be improved.</li>
-    </ul>
-  </section>
+  <h2>2. Data we send to our servers</h2>
+  <p>We use Google Firebase to run the parts of the game that involve other
+  players. Only these things are uploaded:</p>
+  <ul>
+    <li><strong>A player ID</strong> — a random code generated on your device
+      the first time you play. It is not linked to your Apple ID, your phone
+      number or your email.</li>
+    <li><strong>The display name you choose</strong>, if you choose one. This is
+      shown to other players on leaderboards and in rooms.</li>
+    <li><strong>Game results</strong> — your score, IQ result, mode and answer
+      times, so leaderboards and the Daily Challenge can be ranked.</li>
+    <li><strong>Friends and room data</strong> — friend codes, invitations and
+      the temporary state of any room you join.</li>
+  </ul>
+  <p>If you never set a name, you play as a guest and your results are not
+  submitted to the global leaderboards.</p>
 
-  <section>
-    <h2>Third-party services</h2>
-    <p>IQ Race uses the following third-party services to operate:</p>
-    <ul>
-      <li><strong>Google Firebase</strong> — for storing leaderboard data, friend/room data, and remote configuration. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's Firebase privacy information</a>.</li>
-      <li><strong>Facebook SDK</strong> — used only for the optional share and invite-friends features. See <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's Privacy Policy</a>.</li>
-    </ul>
-    <div class="note">We do not sell your personal information to third parties, and we do not use your data for third-party advertising.</div>
-  </section>
+  <h2>3. Analytics</h2>
+  <p>We use Firebase Analytics to understand how the game is used in aggregate —
+  which games get played, where people stop, whether a new feature helps. We
+  send grouped values such as a level band, a streak band and your app language.
+  <strong>We do not send your player ID or your name to Analytics.</strong></p>
 
-  <section>
-    <h2>Data retention and deletion</h2>
-    <p>We keep gameplay data for as long as your player profile is active so that leaderboards and progress work correctly. You can request deletion of your player data at any time by contacting us at the email below.</p>
-  </section>
+  <h2>4. Advertising</h2>
+  <p>IQ Race shows rewarded video ads supplied by Google AdMob. You choose
+  whether to watch one; they are never forced on you, and there are no ads
+  between games.</p>
+  <p>To serve and measure these ads, Google may collect your device's
+  advertising identifier (IDFA), your IP address, ad interaction data and basic
+  diagnostic information. This data may be used to show you personalised ads
+  inside this app and in other apps and websites owned by other companies.</p>
 
-  <section>
-    <h2>Children's privacy</h2>
-    <p>IQ Race is a general-audience puzzle game and does not knowingly collect personal information from children beyond the anonymous gameplay data described above. If you believe a child has provided us with personal information beyond this, please contact us and we will remove it.</p>
-  </section>
+  <h3>Your tracking choice</h3>
+  <p>The first time you open IQ Race, iOS asks whether you allow the app to
+  track you across apps and websites. If you decline, the app does not access
+  your advertising identifier and you will see non-personalised ads instead. The
+  game works exactly the same either way. You can change your answer at any time
+  in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</p>
+  <p>Google's handling of this data is described in
+  <a href="https://policies.google.com/technologies/partner-sites">Google's
+  Privacy &amp; Terms</a>. You can manage your ad preferences at
+  <a href="https://adssettings.google.com">Google Ad Settings</a>.</p>
 
-  <section>
-    <h2>Changes to this policy</h2>
-    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date.</p>
-  </section>
+  <h2>5. What we never collect</h2>
+  <ul>
+    <li>We do not collect your email address, phone number or real name.</li>
+    <li>We do not collect your precise location.</li>
+    <li>We do not upload your profile photo.</li>
+    <li>We do not sell your data to anyone, and we do not share it with data
+      brokers.</li>
+    <li>There are no in-app purchases, so we hold no payment information.</li>
+  </ul>
 
-  <section>
-    <h2>Contact us</h2>
-    <p>Questions about this policy or your data? Email us at <a href="mailto:iqracegame@gmail.com">iqracegame@gmail.com</a>.</p>
-  </section>
-</main>
+  <h2>6. Children</h2>
+  <p>IQ Race is not directed at children under 13, and we do not knowingly
+  collect personal information from children under 13. Because the app shows
+  third-party advertising, we ask that children under 13 do not use it without a
+  parent or guardian. If you believe a child has provided us with information,
+  contact us and we will delete it.</p>
 
-<footer>
-  IQ Race — a game by DREAM MOTION
-</footer>
+  <h2>7. How long we keep things</h2>
+  <p>Weekly leaderboards reset every Monday at 00:00 UTC. Room data is temporary
+  and is discarded once a room ends. Your player record stays until you ask us
+  to remove it.</p>
+
+  <h2>8. Removing your data</h2>
+  <p>Deleting the app removes everything stored on your device. To also remove
+  your player record, display name and leaderboard entries from our servers,
+  email us from the address below with your friend code — you can find it in the
+  app under <strong>Account &gt; Friends</strong>. We will delete the record
+  within 60 days.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If we change how the app handles data, we will update this page and change
+  the date at the top. Significant changes will also be noted in the app's
+  release notes on the App Store.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions, or a deletion request:
+  <a href="mailto:iqracegame@gmail.com">iqracegame@gmail.com</a></p>
+
+  <footer>
+    IQ Race — Train Your Brain. This app is a game. Your Brain IQ is a score
+    inside the app and is not a clinical or psychological assessment.
+  </footer>
+
+</div>
 
 </body>
 </html>
